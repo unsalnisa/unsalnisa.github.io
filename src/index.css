@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f9f3db;
+  --color-ink: #181a4d;
+  --color-mute: #66677f;
+  --color-moss: #0f4a42;
+  --color-line: #e6dcbc;
+  --color-sage: #6b7f70;
+  --color-ivory: #faf9f6;
+  --color-linen: #ebe8e1;
+  --color-night: #1b1d3a;
+  --color-night-2: #262a52;
+  --color-parch: #f3e2b3;
+  --color-gold: #f2c14e;
+  --color-coral: #f03172;
+  --color-saffron: #ffae00;
+  --color-sky: #273287;
+  --color-lilac: #e990a2;
+  --color-mint: #0f4a42;
+  --color-indigo: #181a4d;
+  --color-orange: #ff340c;
+  --color-red: #e0070f;
+  --color-olive: #cac307;
+  --color-powder: #98b3ea;
+  --color-brown: #441b07;
+
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter Tight", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-garamond: "Cormorant Garamond", Georgia, serif;
+  --font-pixel: "Press Start 2P", monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+body { overflow-x: hidden; }
+::selection { background: var(--color-coral); color: var(--color-paper); }
+
+/* Hide the native cursor only when the custom one is active (fine pointer, motion allowed). */
+html.has-cursor, html.has-cursor * { cursor: none !important; }
+html.has-cursor input, html.has-cursor textarea { cursor: text !important; }
+
+:focus-visible { outline: 2px solid var(--color-coral); outline-offset: 4px; border-radius: 4px; }
+
+.skip-link {
+  position: fixed; left: 1rem; top: -4rem; z-index: 100;
+  background: var(--color-ink); color: var(--color-paper); padding: .6rem 1rem; border-radius: 999px;
+  transition: top .2s;
+}
+.skip-link:focus { top: 1rem; }
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.pixelated { image-rendering: pixelated; }
+
+/* subtle paper grain */
+.grain::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 60; opacity: .05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+
+section[id] { scroll-margin-top: 4rem; }
+
+/* Clip only vertically (for reveal animations) with room for ascenders, descenders,
+   accents (Ü) and italic overhang, so letters are never cut. */
+.clip-y {
+  overflow-x: visible;
+  overflow-y: clip;
+  overflow-clip-margin: 0.04em;
+  padding-top: 0.16em;
+  padding-bottom: 0.2em;
+  margin-top: -0.16em;
+  margin-bottom: -0.2em;
+}
