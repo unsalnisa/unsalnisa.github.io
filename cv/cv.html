@@ -10,7 +10,7 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: "Inter Tight", Helvetica, Arial, sans-serif;
-    color: #2b2b33; font-size: 9.2pt; line-height: 1.36;
+    color: #2b2b33; font-size: 9.1pt; line-height: 1.34;
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   .page { width: 210mm; min-height: 297mm; padding: 13mm 15mm 10mm; }
@@ -25,7 +25,7 @@
   .summary { margin-top: 5mm; padding-top: 3.4mm; border-top: 1px solid #1f1f26; }
   .summary p + p { margin-top: 1.6mm; }
 
-  section { margin-top: 3.8mm; }
+  section { margin-top: 3.4mm; }
   h2 {
     font-size: 10pt; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #181a4d;
     padding: 1.3mm 0; border-top: 1px solid #1f1f26; border-bottom: 1px solid #1f1f26; margin-bottom: 2.4mm;
@@ -33,7 +33,7 @@
   .skills { display: grid; grid-template-columns: 44mm 1fr; row-gap: 0.9mm; }
   .skills b { font-weight: 600; color: #1f1f26; }
 
-  .item + .item { margin-top: 2.4mm; }
+  .item + .item { margin-top: 2.1mm; }
   .item-head { display: flex; justify-content: space-between; gap: 6mm; }
   .item-head h3 { font-size: 10pt; font-weight: 700; color: #1f1f26; }
   .item-head span { font-size: 9pt; color: #5c5c66; white-space: nowrap; }
@@ -60,21 +60,18 @@
   </header>
 
   <div class="summary">
-    <p>I am a Software Engineering student who enjoys building software with a strong focus on user experience. I have experience
-      developing applications with Java, Python, C# and TypeScript, and I am particularly interested in object-oriented programming,
-      algorithms and optimization.</p>
-    <p>I am improving my skills in Machine Learning and enjoy designing modern, aesthetically pleasing interfaces: I design in Figma
-      and turn those designs into responsive React applications. I am curious, productive and a fast learner with strong
-      problem-solving skills.</p>
+    <p>I am a Software Engineering student who builds software with a strong focus on user experience, using Java, Python, C# and
+      TypeScript. I am particularly interested in object-oriented programming, algorithms and machine learning, and I enjoy designing
+      modern interfaces in Figma and turning them into responsive React applications. Curious, productive and a fast learner.</p>
   </div>
 
   <section>
     <h2>Technical Skills</h2>
     <div class="skills">
       <b>Programming Languages:</b><span>Java, Python, C#, SQL, TypeScript, JavaScript</span>
-      <b>Web &amp; Frontend:</b><span>HTML5, CSS, React, Tailwind CSS, Vite, Responsive Design</span>
-      <b>Backend &amp; Data:</b><span>FastAPI, REST APIs, MongoDB, SQLite</span>
-      <b>Machine Learning &amp; AI:</b><span>scikit-learn, classification models, LLM integration</span>
+      <b>Web &amp; Frontend:</b><span>HTML5, CSS, React, Next.js, Tailwind CSS, Vite, Responsive Design</span>
+      <b>Backend &amp; Data:</b><span>FastAPI, REST APIs, SQLAlchemy, MongoDB, SQLite</span>
+      <b>Machine Learning &amp; AI:</b><span>scikit-learn (Logistic Regression, Random Forest, K-Means, PCA), LLM integration</span>
       <b>Software Development:</b><span>OOP, Software Analysis and Design, Design Patterns, Algorithms</span>
       <b>Tools:</b><span>Git &amp; GitHub, VS Code, IntelliJ IDEA, PyCharm, Figma</span>
       <b>Languages:</b><span>Turkish (Native), English (B2)</span>
@@ -88,9 +85,17 @@
       <div class="item-head"><h3>DermAssistant — Skincare Analysis &amp; Recommendation Platform</h3><span>Graduation project · 2026</span></div>
       <div class="meta">Python, FastAPI, scikit-learn, React, Vite, Tailwind CSS, SQLite</div>
       <ul>
-        <li>Built a platform that recommends skincare products by skin type, concerns and budget, and builds personal routines.</li>
-        <li>Developed a 15-question skin-type test powered by a logistic regression model that explains which answers shaped each result.</li>
+        <li>Recommends skincare products by skin type, concerns and budget; a 15-question test with a logistic regression model predicts skin type and explains which answers shaped the result.</li>
         <li>Designed a rule engine that gives each product a green / yellow / red verdict, plus ingredient analysis, review sentiment summaries and a TF-IDF based finder for cheaper alternatives.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><h3>LastlyLab — AI-Powered Flavor Discovery Lab</h3><span>2026</span></div>
+      <div class="meta">Next.js, React, TypeScript, Tailwind CSS, FastAPI, SQLAlchemy, scikit-learn, LLM (OpenRouter)</div>
+      <ul>
+        <li>Trained a Random Forest on 57,691 real recipes to score ingredient compatibility (ROC-AUC 0.78 vs. 0.64 baseline), with K&#8209;Means and PCA for a flavor map.</li>
+        <li>Built a drag-and-drop lab, analysis reports with a flavor wheel and an AI chef that writes recipes from the ML output; accounts, email verification and AI usage limits.</li>
       </ul>
     </div>
 
@@ -98,8 +103,7 @@
       <div class="item-head"><h3>BitLore — AI-Assisted Learning RPG</h3><span>2026 · bitlore-78mn.onrender.com</span></div>
       <div class="meta">React, TypeScript, Tailwind CSS, Motion, FastAPI, MongoDB, LLM structured outputs</div>
       <ul>
-        <li>Created a pixel-art game that turns PDF study notes into a world map: headings become regions, sub-headings become levels.</li>
-        <li>Generated lessons and questions with an LLM, keeping only content that quotes a real sentence from the PDF.</li>
+        <li>Pixel-art game that turns PDF notes into a world map; LLM-generated lessons are kept only if they quote a real sentence from the PDF.</li>
         <li>Implemented fights with three question types, boss battles, daily streaks, spaced review and a shop; fully bilingual (TR / EN).</li>
       </ul>
     </div>
@@ -114,8 +118,7 @@
     <div class="item">
       <div class="item-head"><h3>AdvTech_AirPollution — Erasmus+ Research Project</h3><span>Craiova, Romania · 2023</span></div>
       <ul>
-        <li>Contributed to air-pollution data analysis and research on technology in education with an international team,
-          strengthening my technical communication and presentation skills in English.</li>
+        <li>Contributed to air-pollution data analysis and research on technology in education with an international team.</li>
       </ul>
     </div>
   </section>
