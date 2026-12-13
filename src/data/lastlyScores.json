@@ -1,0 +1,879 @@
+{
+ "combos": {
+  "dark_chocolate+strawberry": {
+   "score": 34,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "dark_chocolate",
+     "score": 34,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "banana+strawberry": {
+   "score": 99,
+   "verdict": "Excellent match",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "banana",
+     "score": 99,
+     "type": "harmonious",
+     "reason": "shared aromas: fruity"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "basil+strawberry": {
+   "score": 37,
+   "verdict": "Experimental",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "basil",
+     "score": 37,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess",
+    "umami"
+   ]
+  },
+  "strawberry+tomato": {
+   "score": 8,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess"
+   ]
+  },
+  "lemon+strawberry": {
+   "score": 82,
+   "verdict": "Excellent match",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "lemon",
+     "score": 82,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess",
+    "umami"
+   ]
+  },
+  "banana+dark_chocolate": {
+   "score": 75,
+   "verdict": "Excellent match",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "banana",
+     "score": 75,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    }
+   ],
+   "missing": [
+    "sourness",
+    "saltiness",
+    "umami"
+   ]
+  },
+  "basil+dark_chocolate": {
+   "score": 12,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "basil",
+     "score": 12,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (6 of 57,691)"
+    }
+   ],
+   "missing": [
+    "sourness",
+    "saltiness",
+    "umami"
+   ]
+  },
+  "dark_chocolate+tomato": {
+   "score": 8,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "dark_chocolate+lemon": {
+   "score": 5,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "lemon",
+     "score": 5,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "banana+basil": {
+   "score": 14,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "banana",
+     "b": "basil",
+     "score": 14,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (12 of 57,691)"
+    }
+   ],
+   "missing": [
+    "sourness",
+    "saltiness",
+    "umami"
+   ]
+  },
+  "banana+tomato": {
+   "score": 11,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "banana",
+     "b": "tomato",
+     "score": 11,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "banana+lemon": {
+   "score": 58,
+   "verdict": "Promising",
+   "pairs": [
+    {
+     "a": "banana",
+     "b": "lemon",
+     "score": 58,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "basil+tomato": {
+   "score": 82,
+   "verdict": "Excellent match",
+   "pairs": [
+    {
+     "a": "basil",
+     "b": "tomato",
+     "score": 82,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess"
+   ]
+  },
+  "basil+lemon": {
+   "score": 51,
+   "verdict": "Promising",
+   "pairs": [
+    {
+     "a": "basil",
+     "b": "lemon",
+     "score": 51,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "sweetness",
+    "saltiness",
+    "creaminess",
+    "umami"
+   ]
+  },
+  "lemon+tomato": {
+   "score": 47,
+   "verdict": "Experimental",
+   "pairs": [
+    {
+     "a": "tomato",
+     "b": "lemon",
+     "score": 47,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess"
+   ]
+  },
+  "banana+dark_chocolate+strawberry": {
+   "score": 59,
+   "verdict": "Promising",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "dark_chocolate",
+     "score": 34,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    },
+    {
+     "a": "strawberry",
+     "b": "banana",
+     "score": 99,
+     "type": "harmonious",
+     "reason": "shared aromas: fruity"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "banana",
+     "score": 75,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "basil+dark_chocolate+strawberry": {
+   "score": 23,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "dark_chocolate",
+     "score": 34,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    },
+    {
+     "a": "strawberry",
+     "b": "basil",
+     "score": 37,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "basil",
+     "score": 12,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (6 of 57,691)"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "dark_chocolate+strawberry+tomato": {
+   "score": 14,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "dark_chocolate",
+     "score": 34,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    },
+    {
+     "a": "strawberry",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "dark_chocolate+lemon+strawberry": {
+   "score": 30,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "dark_chocolate",
+     "score": 34,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    },
+    {
+     "a": "strawberry",
+     "b": "lemon",
+     "score": 82,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "lemon",
+     "score": 5,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "banana+basil+strawberry": {
+   "score": 39,
+   "verdict": "Experimental",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "banana",
+     "score": 99,
+     "type": "harmonious",
+     "reason": "shared aromas: fruity"
+    },
+    {
+     "a": "strawberry",
+     "b": "basil",
+     "score": 37,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    },
+    {
+     "a": "banana",
+     "b": "basil",
+     "score": 14,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (12 of 57,691)"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "banana+strawberry+tomato": {
+   "score": 30,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "banana",
+     "score": 99,
+     "type": "harmonious",
+     "reason": "shared aromas: fruity"
+    },
+    {
+     "a": "strawberry",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "banana",
+     "b": "tomato",
+     "score": 11,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "banana+lemon+strawberry": {
+   "score": 73,
+   "verdict": "Excellent match",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "banana",
+     "score": 99,
+     "type": "harmonious",
+     "reason": "shared aromas: fruity"
+    },
+    {
+     "a": "strawberry",
+     "b": "lemon",
+     "score": 82,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "banana",
+     "b": "lemon",
+     "score": 58,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "basil+strawberry+tomato": {
+   "score": 32,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "basil",
+     "score": 37,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    },
+    {
+     "a": "strawberry",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "basil",
+     "b": "tomato",
+     "score": 82,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess"
+   ]
+  },
+  "basil+lemon+strawberry": {
+   "score": 51,
+   "verdict": "Promising",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "basil",
+     "score": 37,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    },
+    {
+     "a": "strawberry",
+     "b": "lemon",
+     "score": 82,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "basil",
+     "b": "lemon",
+     "score": 51,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess",
+    "umami"
+   ]
+  },
+  "lemon+strawberry+tomato": {
+   "score": 34,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "strawberry",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "strawberry",
+     "b": "lemon",
+     "score": 82,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "tomato",
+     "b": "lemon",
+     "score": 47,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess"
+   ]
+  },
+  "banana+basil+dark_chocolate": {
+   "score": 27,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "banana",
+     "score": 75,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "basil",
+     "score": 12,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (6 of 57,691)"
+    },
+    {
+     "a": "banana",
+     "b": "basil",
+     "score": 14,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (12 of 57,691)"
+    }
+   ],
+   "missing": [
+    "sourness",
+    "saltiness",
+    "umami"
+   ]
+  },
+  "banana+dark_chocolate+tomato": {
+   "score": 24,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "banana",
+     "score": 75,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    },
+    {
+     "a": "banana",
+     "b": "tomato",
+     "score": 11,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "banana+dark_chocolate+lemon": {
+   "score": 34,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "banana",
+     "score": 75,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances bitterness"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "lemon",
+     "score": 5,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    },
+    {
+     "a": "banana",
+     "b": "lemon",
+     "score": 58,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "basil+dark_chocolate+tomato": {
+   "score": 26,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "basil",
+     "score": 12,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (6 of 57,691)"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    },
+    {
+     "a": "basil",
+     "b": "tomato",
+     "score": 82,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "basil+dark_chocolate+lemon": {
+   "score": 17,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "basil",
+     "score": 12,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (6 of 57,691)"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "lemon",
+     "score": 5,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    },
+    {
+     "a": "basil",
+     "b": "lemon",
+     "score": 51,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "dark_chocolate+lemon+tomato": {
+   "score": 15,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "dark_chocolate",
+     "b": "tomato",
+     "score": 8,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    },
+    {
+     "a": "dark_chocolate",
+     "b": "lemon",
+     "score": 5,
+     "type": "risky",
+     "reason": "contrast: fruity balances bitterness"
+    },
+    {
+     "a": "tomato",
+     "b": "lemon",
+     "score": 47,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "banana+basil+tomato": {
+   "score": 28,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "banana",
+     "b": "basil",
+     "score": 14,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (12 of 57,691)"
+    },
+    {
+     "a": "banana",
+     "b": "tomato",
+     "score": 11,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "basil",
+     "b": "tomato",
+     "score": 82,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "banana+basil+lemon": {
+   "score": 33,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "banana",
+     "b": "basil",
+     "score": 14,
+     "type": "risky",
+     "reason": "rarely combined in real recipes (12 of 57,691)"
+    },
+    {
+     "a": "banana",
+     "b": "lemon",
+     "score": 58,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "basil",
+     "b": "lemon",
+     "score": 51,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "umami"
+   ]
+  },
+  "banana+lemon+tomato": {
+   "score": 30,
+   "verdict": "Risky combination",
+   "pairs": [
+    {
+     "a": "banana",
+     "b": "tomato",
+     "score": 11,
+     "type": "risky",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "banana",
+     "b": "lemon",
+     "score": 58,
+     "type": "complementary",
+     "reason": "contrast: sweetness balances sourness"
+    },
+    {
+     "a": "tomato",
+     "b": "lemon",
+     "score": 47,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness"
+   ]
+  },
+  "basil+lemon+tomato": {
+   "score": 56,
+   "verdict": "Promising",
+   "pairs": [
+    {
+     "a": "basil",
+     "b": "tomato",
+     "score": 82,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    },
+    {
+     "a": "basil",
+     "b": "lemon",
+     "score": 51,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    },
+    {
+     "a": "tomato",
+     "b": "lemon",
+     "score": 47,
+     "type": "harmonious",
+     "reason": "shared aromas: green"
+    }
+   ],
+   "missing": [
+    "saltiness",
+    "creaminess"
+   ]
+  }
+ }
+}

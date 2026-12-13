@@ -25,7 +25,7 @@ export const thinking = [
 
 // Only technologies confirmed in the CV or in the projects' source code.
 export const expertise = [
-  { key: "frontend", label: "Frontend", color: "#273287", items: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS", "Vite", "Motion"] },
+  { key: "frontend", label: "Frontend", color: "#273287", items: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Vite", "Motion"] },
   { key: "design", label: "Design", color: "#F03172", items: ["Figma", "UI Design", "Responsive Design", "UX Fundamentals"] },
   { key: "intelligent", label: "Intelligent Systems", color: "#0F4A42", items: ["Machine Learning", "scikit-learn", "LLM-powered apps", "Data-driven interfaces"] },
   { key: "engineering", label: "Engineering", color: "#E0070F", items: ["Java", "Python", "C#", "SQL", "FastAPI", "MongoDB", "OOP & Design Patterns", "Algorithms"] },

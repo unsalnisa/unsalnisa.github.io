@@ -6,7 +6,7 @@ import type { Shot } from "../data/projects";
  * Horizontal gallery of real app screens. Scroll, drag with the mouse, use the arrow buttons
  * or the keyboard; click a screen to open it full-screen.
  */
-export default function Gallery({ shots, theme }: { shots: Shot[]; theme: "derm" | "pixel" }) {
+export default function Gallery({ shots, theme }: { shots: Shot[]; theme: "derm" | "pixel" | "lab" }) {
   const track = useRef<HTMLDivElement>(null);
   const drag = useRef({ down: false, x: 0, left: 0, moved: false });
   const [open, setOpen] = useState<number | null>(null);

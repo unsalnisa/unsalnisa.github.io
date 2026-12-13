@@ -24,12 +24,21 @@
   --color-olive: #cac307;
   --color-powder: #98b3ea;
   --color-brown: #441b07;
+  /* LastlyLab identity */
+  --color-labpaper: #e9e3d5;
+  --color-labsheet: #f1ece1;
+  --color-labink: #242820;
+  --color-acid: #c5d45a;
+  --color-acidink: #5d6a14;
+  --color-tomato: #d65d3d;
 
   --font-display: "Instrument Serif", Georgia, serif;
   --font-sans: "Inter Tight", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --font-garamond: "Cormorant Garamond", Georgia, serif;
   --font-pixel: "Press Start 2P", monospace;
+  --font-lab: "Bricolage Grotesque", "Inter Tight", sans-serif;
+  --font-labmono: "Space Mono", ui-monospace, monospace;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }

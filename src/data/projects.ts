@@ -18,11 +18,12 @@ export type Project = {
   story: { title: string; body: string[] }[];
   decisions: string[];
   link?: { label: string; href: string };
-  theme: "derm" | "pixel";
+  theme: "derm" | "pixel" | "lab";
 };
 
 const d = (f: string) => `/projects/derm/${f}`;
 const b = (f: string) => `/projects/bitlore/${f}`;
+const l = (f: string) => `/projects/lastly/${f}`;
 
 export const projects: Project[] = [
   {
@@ -160,6 +161,75 @@ export const projects: Project[] = [
       "Pixel fonts for flavour, but body text stays highly readable.",
       "Guests can play instantly with ready-made sample maps — no sign-up wall.",
       "Victory cards are designed to be shared, turning progress into a little social moment.",
+    ],
+  },
+  {
+    slug: "lastlylab",
+    index: "03",
+    name: "LastlyLab",
+    kicker: "AI-powered flavor lab · Machine learning",
+    tagline: "Don't just follow recipes. Discover flavors.",
+    year: "2026",
+    role: "Product design, ML pipeline, frontend & backend",
+    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Framer Motion", "React Flow", "FastAPI", "scikit-learn", "SQLAlchemy", "LLM (OpenRouter)"],
+    cover: l("home.jpg"),
+    theme: "lab",
+    previews: [
+      { src: l("home.jpg"), alt: "LastlyLab home page: Flavor is an experiment", caption: "The journal" },
+      { src: l("lab.jpg"), alt: "Flavor Lab with an ingredient library, lab table and live ML analysis", caption: "Flavor Lab" },
+      { src: l("analysis.jpg"), alt: "Analysis report for strawberry, dark chocolate and banana", caption: "Analysis report" },
+      { src: l("ingredient.jpg"), alt: "Basil ingredient page with taste profile and pairings", caption: "Encyclopedia" },
+    ],
+    gallery: [
+      { src: l("home.jpg"), alt: "LastlyLab home page", caption: "An editorial home page styled like an experimental food journal." },
+      { src: l("home-2.jpg"), alt: "Pick two or three ingredients and watch the model think", caption: "Pick two or three ingredients and watch the model think, live." },
+      { src: l("lab.jpg"), alt: "Flavor Lab workspace", caption: "The Flavor Lab: drag ingredients onto the bench, scores update instantly." },
+      { src: l("analysis.jpg"), alt: "Analysis report header", caption: "Every combination gets a score, a verdict and plain-language findings." },
+      { src: l("analysis-2.jpg"), alt: "Taste dimensions and pair relationships", caption: "Eight taste dimensions and every pair's relationship, with recipe evidence." },
+      { src: l("analysis-3.jpg"), alt: "Interactive flavor wheel", caption: "An interactive flavor wheel and relationship map." },
+      { src: l("ingredients.jpg"), alt: "Ingredient catalogue", caption: "A catalogue of 72 ingredients, searchable and filterable." },
+      { src: l("ingredient.jpg"), alt: "Basil detail page", caption: "Ingredient pages with classic and unexpected (ML) pairings." },
+      { src: l("home-4.jpg"), alt: "Popular combinations with live scores", caption: "Curated combinations, each scored live by the model." },
+      { src: l("recipes.jpg"), alt: "Recipe Studio", caption: "Recipe Studio: turn an experiment into a recipe with AI Chef." },
+    ],
+    story: [
+      {
+        title: "The problem",
+        body: ["Recipes tell you what to do, not why it works. Curious cooks who want to try new combinations have no way to know whether strawberry and basil, or chocolate and chili, will actually work together."],
+      },
+      {
+        title: "The idea",
+        body: [
+          "A flavor laboratory: put ingredients on a lab bench, let a machine-learning engine score how well they pair and why, explore their relationships on a flavor map, then turn the combination into a recipe with an AI chef.",
+          "A clear division of labour: ML decides the scores, balance and suggestions; the language model only explains and cooks from that output — it never invents a score.",
+        ],
+      },
+      {
+        title: "Machine learning approach",
+        body: [
+          "The model learns from the Flavor Network dataset (Ahn et al., 2011): 57,691 real recipes. A pair counts as compatible when it appears together in real recipes much more often than chance (lift). Features are symmetric pair features — taste-profile differences, contrasts like sweet × bitter, aroma overlap and shared flavor compounds — while co-occurrence itself is kept out, so the model has to learn why things pair.",
+          "Random Forest and Gradient Boosting are compared with 5-fold cross-validation; the Random Forest reaches a ROC-AUC of 0.78 against a 0.64 profile-similarity baseline. Scores shown in the app are out-of-fold, and umami values are calibrated with lab measurements. K-Means clustering and PCA draw the flavor map.",
+        ],
+      },
+      {
+        title: "The experience",
+        body: [
+          "Drag-and-drop lab bench with live analysis, a detailed report with a flavor wheel and relationship graph, an ingredient encyclopedia, a recipe studio with a streaming AI chef, and a personal notebook to save and compare experiments.",
+          "Accounts with email verification and password reset, guest notebooks per browser, and daily AI usage limits with an offline fallback so the app keeps working without the language model.",
+        ],
+      },
+      {
+        title: "Frontend implementation",
+        body: [
+          "Next.js 16 and React 19 with TypeScript, Tailwind CSS 4, Framer Motion and React Flow, talking to a FastAPI + SQLAlchemy backend. Every number from the model carries an 'ML engine' badge, and every LLM text an 'AI generated' badge.",
+        ],
+      },
+    ],
+    decisions: [
+      "An 'experimental food journal' art direction: warm paper, acid green and tomato red, condensed grotesque headlines and monospaced lab notes.",
+      "Ingredients presented like specimens in a lab catalogue, turning cooking into a playful science.",
+      "Honest labelling: ML scores, AI text and editorial picks are always visibly marked.",
+      "Everything works for guests; an account only keeps your notebook.",
     ],
   },
 ];
